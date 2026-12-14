@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# YOLO model weights (downloaded automatically on first run)
+*.pt
+*.onnx
+# Keep local checkpoints out, but allow the model provenance note to be committed.
+/weights/**
+!/weights/README.md
+runs/
+
+# Temporary / output media
+temp/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Local validation outputs contain third-party footage and visible registration data.
+/results/**
+!/results/
+!/results/**/
+!/results/**/README.md
+/phase2_validation/
+/Phase2_19696723_Output_*/
+/Phase2_19696723_Review/
+/Phase2_NewVideo_Review_*/
+/Phase3_Results/
+/Phase3_Validation/
+/actual_video_review/
+/selected_video_review*/
+/visible_plate_tracking_demo*/
+/phase2_*diagnostic*/
+/phase2_*experiment*/
+/phase2_*review*/
+/phase2_second_frame_ocr_*/
+/backup_*/
+*.backup_*
+/vehicle_plate_*report.json
+/vehicle_plate_ocr_diagnostic.json
+/plates_frames_check.jpg
+/src/plate_detector copy.py
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

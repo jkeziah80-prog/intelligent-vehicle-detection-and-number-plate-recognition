@@ -1,0 +1,8 @@
+# Tested on Windows with Python 3.13. These are direct application dependencies;
+# CPU/CUDA PyTorch wheels must be selected and installed separately (see README).
+ultralytics-opencv-headless==8.4.236
+opencv-python-headless==5.1.0.95
+streamlit==1.68.0
+numpy==2.5.4
+pillow==13.0.0
+easyocr==1.7.2
