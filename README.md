@@ -75,4 +75,4 @@ python -m unittest discover -s tests -v
 
 ## Public repository contents
 
-The intended public set is the application source, active `src/` modules, tests, dependency documentation, safe result indexes, `.gitignore`, and model provenance notes. Local validation results, plate imagery, sample videos, model weights, diagnostic artifacts, and backups are excluded. Git has not been initialized for this project.
+The intended public set is the application source, active `src/` modules, tests, dependency documentation, safe result indexes, `.gitignore`, and model provenance notes. Local validation results, plate imagery, sample videos, model weights, diagnostic artifacts, and backups are excluded. Git is used for version control, and this project is hosted publicly on GitHub.
